@@ -10,7 +10,7 @@ Start the database
 ------------------
 
 1. Install Docker Compose with ``pip3 install docker-compose``.
-2. Download and unpack or clone the Swarm64 Docker Compose toolkit from <https://github.com/swarm64/s64da-compose>.
+2. Download and unpack or clone the [Swarm64 Docker Compose toolkit](https://github.com/swarm64/s64da-compose).
 3. Go to the unpacked or cloned directory.
 4. Edit the ``.env`` (visible through ``ls -al``) file to set the following parameters:
 
@@ -27,6 +27,4 @@ Start the database
 Running Benchmarks
 ------------------
 
-You may want to proceed with a S64 DA versus PostgreSQL benchmark:
-
-https://github.com/swarm64/tpc-toolkit/wiki/Benchmark-S64-DA-against-PostgreSQL
+You may want to proceed with a [Benchmark S64 DA against PostgreSQL](https://github.com/swarm64/tpc-toolkit/wiki/Benchmark-S64-DA-against-PostgreSQL)
