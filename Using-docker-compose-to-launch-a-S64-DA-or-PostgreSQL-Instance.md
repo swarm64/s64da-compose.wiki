@@ -3,7 +3,7 @@ Use this guide to spin up a S64 DA or PostgreSQL docker container instance.
 Prerequisites
 -------------
 
-* You have installed Swarm64 DA and run the smoke test of the Docker image. For more information, see `Installation and configuration` in the Swarm64 DA user guide.
+* You have installed Swarm64 DA and run the smoke test of the Docker image. For more information, see `Installation and configuration` in the Swarm64 DA user guide. For more information and access to the user guide please send an Email to support@swarm64.com
 * You have Python 3.6 or higher and corresponding pip installed. It may be required to install corresponding Python 3.6 development packages (eg. python3-devel on CentOS).
 
 Start the database
