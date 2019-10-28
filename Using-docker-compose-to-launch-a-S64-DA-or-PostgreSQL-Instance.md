@@ -1,3 +1,5 @@
+Use this guide to spin up a S64 DA or PostgreSQL docker container instance.
+
 Prerequisites
 -------------
 
@@ -8,23 +10,23 @@ Start the database
 ------------------
 
 1. Install Docker Compose with ``pip3 install docker-compose``.
-2. Download and unpack or clone the Swarm64 Docker Compose toolkit.
+2. Download and unpack or clone the Swarm64 Docker Compose toolkit from <https://github.com/swarm64/s64da-compose>.
 3. Go to the unpacked or cloned directory.
 4. Edit the ``.env`` (visible through ``ls -al``) file to set the following parameters:
 
    * ``S64_DA_VERSION`` is the version of S64 DA that you want to evaluate, such as ``3.0.0``.
    * ``DATA_S64DA`` is the data directory that you want to use.
 
-   .. include:: ../includes/evaluating-on-platform.rst
-
 5. (Optional) Edit the ``files/postgresql.conf`` file to adjust the memory requirements and other PostgreSQL parameters as needed.
+   The provided configuration is suited to benchmarks up to 1TB worth of data and 384GB of system RAM.
+6. Start the Database:
+    * S64 DA on Intel PAC: ``docker-compose -f docker-compose-s64da-pac up``
+    * S64 DA on Xilinx Alveo: ``docker-compose -f docker-compose-s64da-xilinx up``
+    * Native PostgreSQL: ``docker-compose -f docker-compose-psql up``
 
-    The provided configuration is suited to benchmarks up to 1TB worth of data and 384GB of system RAM.
-
-6. Start the database:
-* S64 DA on Intel PAC: ``docker-compose -f docker-compose-s64da-pac up``
-* S64 DA on Xilinx Alveo: ``docker-compose -f docker-compose-s64da-xilinx up``
-* Native PostgreSQL: docker-compomse -f docker-compose-psql up``
+Running Benchmarks
+------------------
 
 You may want to proceed with a S64 DA versus PostgreSQL benchmark:
+
 https://github.com/swarm64/tpc-toolkit/wiki/Benchmark-S64-DA-against-PostgreSQL
